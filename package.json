@@ -1,6 +1,7 @@
 {
   "name": "nova-pasta-6",
   "version": "1.0.0",
+  "type": "module",
   "description": "A basic Express.js project",
   "main": "index.js",
   "scripts": {

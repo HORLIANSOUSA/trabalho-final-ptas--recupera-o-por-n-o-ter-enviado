@@ -9,10 +9,15 @@
     "dev": "node --watch ./src/server.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": ["express", "api", "server"],
+  "keywords": [
+    "express",
+    "api",
+    "server"
+  ],
   "author": "Your Name",
   "license": "MIT",
   "dependencies": {
-    "express": "^5.1.0"
+    "express": "^5.1.0",
+    "mongoose": "^8.20.0"
   }
 }
